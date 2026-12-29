@@ -1,0 +1,16 @@
+{
+  "name": "merge-sorted",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.17",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
